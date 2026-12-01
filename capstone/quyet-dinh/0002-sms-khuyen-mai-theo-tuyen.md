@@ -4,7 +4,7 @@
 - Ngày họp: 2026-12-01
 - Tầng: owner
 - Kết quả: Chấp thuận có điều kiện
-- Quyết định: Marketing được gửi SMS khuyến mãi cho khách đi tuyến lặp lại, chỉ gửi cho khách đã bật "đồng ý nhận khuyến mãi". Danh sách gửi là phân khúc tạo trong công cụ SMS, không xuất bảng thô. Gửi sớm nhất từ 15/12/2026, sau khi đủ điều kiện 1–4.
+- Quyết định: Marketing được gửi SMS khuyến mãi cho khách đi tuyến lặp lại, chỉ gửi cho khách đã bật "đồng ý nhận khuyến mãi". Danh sách gửi là phân khúc tạo trong công cụ SMS, không xuất bảng thô. Gửi sớm nhất từ 15/12/2026, sau khi đủ điều kiện 1–5.
 - A (người ký, một chức danh): Trưởng khối Vận hành
 - C: DPO, Steward dữ liệu chuyến đi, Trưởng Marketing, Chủ tịch hội đồng dữ liệu
 - I: Trưởng Data Engineering, Văn phòng governance

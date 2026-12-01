@@ -6,9 +6,9 @@ Chấm CaseCo như nhóm đang dựng trong repo ngày 2026-12-01, không chấm
 
 | Chiều | Điểm (1–5) | Bằng chứng (đường dẫn file) | Bước tiếp theo |
 |---|---|---|---|
-| Vai trò | 2 | `ngay-02/lab-hoi-dong.md` (RACI ghi owner, steward, custodian cho dữ liệu chuyến đi) | Viết `capstone/van-hanh/raci.md` ghi owner, steward, custodian cho mọi bảng dùng chung, trước Ngày 3 |
-| Cơ quan và quyết định | 2 | `capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md` (biên bản ghi theo quy chế 4 tầng, mới là dự thảo) | Viết `capstone/van-hanh/so-do-governance.md` và đưa quy chế 4 tầng cho ban chỉ đạo ban hành |
-| Chính sách và tiêu chuẩn | 1 | Chưa có chính sách hay tiêu chuẩn nào trong `capstone/chinh-sach/` | Viết 1 chính sách và 1 tiêu chuẩn cho dữ liệu chuyến đi, ghi người duyệt và cách đo tuân thủ |
+| Vai trò | 2 | `capstone/van-hanh/raci.md` và `ngay-02/lab-hoi-dong.md` (RACI 8 quyết định, mỗi dòng một A; owner, steward, custodian cho dữ liệu chuyến đi) | Ghi owner, steward, custodian cho mọi bảng dùng chung, trước Ngày 3 |
+| Cơ quan và quyết định | 2 | `capstone/van-hanh/so-do-governance.md` và `capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md` (bốn tầng, nhịp họp, tín hiệu leo thang; biên bản ghi theo đó, quy chế vẫn là dự thảo) | Đưa quy chế 4 tầng cho ban chỉ đạo ban hành |
+| Chính sách và tiêu chuẩn | 2 | `capstone/chinh-sach/chinh-sach-su-dung-du-lieu-chuyen-di.md` và `capstone/chinh-sach/tieu-chuan-so-dien-thoai.md` (có người duyệt, người thi hành, chỉ số đo; mới là bản nháp, chưa ban hành) | Hội đồng duyệt và ban chỉ đạo ban hành; sau đó đo tuân thủ để lên mức 3 |
 | Metadata và glossary | 1 | Chưa có catalog, chưa có định nghĩa thuật ngữ thống nhất | Viết định nghĩa "chuyến lặp lại" và "khách đi sân bay thường xuyên" có steward ký |
 | Chất lượng dữ liệu | 1 | Biết 7% số điện thoại sai định dạng, nhưng chưa có quy tắc có ngưỡng và người đọc định kỳ | Ban hành quy tắc: số sai định dạng dưới 1% mỗi tuần, steward báo con số ở họp hội đồng |
 | Bảo vệ dữ liệu cá nhân | 2 | `capstone/quyet-dinh/0003-chia-se-doi-tac-bao-hiem.md` (có DPO, căn cứ pháp lý trích điều khoản; chưa có hồ sơ đánh giá tác động) | DPO lập hồ sơ đánh giá tác động theo Điều 21 cho Phần A trước 14/12/2026 |

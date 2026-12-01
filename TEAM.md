@@ -33,8 +33,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nghongsan
 
-- **Phần tôi đã đóng góp** Trưởng khối Vận hành (owner): đề nghị tách hồ sơ hai phần, đặt điều kiện nút từ chối và theo dõi khiếu nại cho Phần A
-- **Điều tôi học được** Owner không tránh rủi ro bằng cách đẩy chữ ký cho bên đề xuất, mà bằng điều kiện có người làm, ngưỡng và hạn. Dùng trong công ty thì owner ký; dữ liệu rời công ty thì vượt quyền owner.
+- **Phần tôi đã đóng góp** Trưởng khối Vận hành (owner bảng chuyến đi). Trong phiên: đề nghị tách MKT-07 thành hai phần thay vì duyệt cả gói; nói rõ owner không ký thay Marketing; đồng ý Phần A với điều kiện có nút từ chối một bước, danh sách loại trừ trước mỗi đợt gửi, theo dõi khiếu nại hằng tuần (tháng trước có 40 khiếu nại) và dừng chiến dịch khi vượt mức; nói Phần B vượt quyền owner nên phải chờ DPO thẩm định. Sau phiên: viết biên bản 0002 (Phần A), ghi tầng owner và tự đứng tên người ký.
+- **Điều tôi học được** Owner không tránh rủi ro bằng cách đẩy chữ ký cho bên đề xuất, mà bằng điều kiện có người làm, ngưỡng và hạn: "40 khiếu nại một tháng" chỉ thành công cụ kiểm soát khi nó thành "quá 10 khiếu nại một tuần thì tôi dừng chiến dịch trong 24 giờ". Dùng dữ liệu trong công ty thì owner ký; dữ liệu rời công ty thì vượt quyền owner và phải lên hội đồng.
 
 ### @Jay-Gabriel
 
