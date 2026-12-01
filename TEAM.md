@@ -1,21 +1,21 @@
 # TEAM · Track 5 · Day 02
 
-- **Tên nhóm** Nhóm Tập Đoàn Ba Chân
+- **Tên nhóm** Nhóm 4 · Tập Đoàn Ba Chân
 - **Lớp** K5 · L3 · Track 5
 
 ## Thành viên và phân công
 
 Điền một dòng cho mỗi thành viên. Dùng vai đã thống nhất trong [hồ sơ CaseCo](docs/handouts/01-ho-so-caseco.md#bảy-vai-trong-phiên-hội-đồng).
 
-| STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp | Phần việc phụ trách |
+| STT | Tên GitHub | Họ và tên | MSSV | Vai trong phiên họp | Phần việc phụ trách |
 |---:|---|---|---|---|---|
 | 1 | @dihnhuonq130104 | Đinh Thị Hường | 2A202603569 | Chủ tịch hội đồng | Điều phối, TEAM.md, chạy tự kiểm, mở PR |
 | 2 | @NguyenQuangDunghe161764 | Nguyễn Quang Dũng | 2A202604031 | DPO | Biên bản Phần B (0003), tra Luật 91/2025 |
-| 3 | @nghongsan | Nguyễn Thị Hồng San | 2A202603513 | Trưởng khối Vận hành | Biên bản Phần A (0002) |
+| 3 | @nghongsan | Nguyễn Thị Hồng San | 2A202603513 | Trưởng khối Vận hành | Biên bản Phần A (0002), bài về nhà trước Ngày 3 |
 | 4 | @Jay-Gabriel | Trần Gia Bảo | 2A202603914 | Trưởng khối Marketing | RACI 5 quyết định |
 | 5 | @laminh-h | Hoàng Lam Minh | 2A202603566 | Steward dữ liệu chuyến đi | Tự chấm mức trưởng thành |
 | 6 | @AnK17-UIT | Nguyễn Hoàng Gia An | 2A202603799 | Trưởng Data Engineering | Soát chéo biên bản và RACI |
-| 7 | @Hung-341 | Lê Gia Hưng | 2A202603706 | Quan sát viên | Ghi chép phiên họp, phiếu chấm nháp, mục chữa bài |
+| 7 | @Hung-341 | Lê Gia Hưng | 2A202603706 | Quan sát viên | Ghi chép phiên họp, phiếu chấm nháp, mục chữa bài, sửa biên bản và RACI theo quy chế, commit bài nhóm |
 
 ## INDIVIDUAL
 
@@ -23,12 +23,12 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @dihnhuonq130104
 
-- **Phần tôi đã đóng góp** Chủ tịch hội đồng: điều khiển phiên, chốt hai phần; điều phối, mở PR
+- **Phần tôi đã đóng góp** Chủ tịch hội đồng. Trong phiên: đọc quy chế ở đầu phiên (chia sẻ ra ngoài do hội đồng quyết; dùng trong công ty do owner quyết, hội đồng cho ý kiến), mời từng vai phát biểu, hỏi còn ý kiến khác trước khi chốt, chốt Phần B từ chối kèm điều kiện mở lại. Sau phiên: điều phối nhóm, merge bài vào fork và mở PR #5 nộp bài.
 - **Điều tôi học được** Quy chế tôi đọc ở đầu phiên đã nói rõ ai ký, nhưng lúc chốt Phần A tôi lại tự nhận ký. Trước khi chốt, chủ tịch phải đối chiếu bốn tín hiệu leo thang, không dựa vào chức danh của mình.
 
 ### @NguyenQuangDunghe161764
 
-- **Phần tôi đã đóng góp** DPO: căn cứ pháp lý hai phần, tra Điều 7, 9, 15, 21 Luật 91/2025
+- **Phần tôi đã đóng góp** DPO. Trong phiên: ở Phần B nêu Luật 91/2025 cấm mua bán dữ liệu cá nhân, rồi chỉ ra bỏ khoản thu tiền vẫn chưa đủ vì cần sự đồng ý riêng cho việc chia sẻ với bên thứ ba; hỏi CaseCo có trường đồng ý đó không và đề nghị chưa chia sẻ khi chưa có. Sau phiên: căn cứ pháp lý cho hai biên bản (Điều 7 khoản 6, Điều 9 khoản 2, Điều 15 khoản 2 điểm b, Điều 21 khoản 1).
 - **Điều tôi học được** Căn cứ pháp lý phải trích đến điều, khoản và nói vì sao áp dụng. Ở Phần B, bỏ khoản thu tiền vẫn chưa đủ, vì còn cần sự đồng ý riêng cho việc chia sẻ với bên thứ ba. DPO tư vấn (C), không ký thay.
 
 ### @nghongsan
@@ -43,17 +43,17 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @laminh-h
 
-- **Phần tôi đã đóng góp** Steward: đánh giá dữ liệu dùng được không, đề xuất chỉ gửi cho 55% khách đã đồng ý
+- **Phần tôi đã đóng góp** Steward dữ liệu chuyến đi. Trong phiên: báo 7% số điện thoại sai định dạng; trường đồng ý chỉ có từ tháng 3/2026 và khoảng 55% khách đã bật; trường này là đồng ý nhận khuyến mãi của CaseCo, không phải đồng ý chia sẻ cho bên thứ ba. Đề xuất Phần A chỉ gửi cho nhóm đã đồng ý. Sau phiên: tự chấm mức trưởng thành sáu chiều kèm đường dẫn bằng chứng.
 - **Điều tôi học được** Một con số cụ thể như 55% khách đã đồng ý có thể làm hội đồng đổi hướng. Steward cần nói dữ liệu dùng được đến đâu, kèm điều kiện kiểm tra được.
 
 ### @AnK17-UIT
 
-- **Phần tôi đã đóng góp** Trưởng Data Engineering: phương án segment trong công cụ SMS, không xuất bảng thô; chuẩn hoá số điện thoại
+- **Phần tôi đã đóng góp** Trưởng Data Engineering (custodian). Trong phiên: cho biết tạo được phân khúc ngay trong công cụ SMS trong khoảng 3 ngày, không cần xuất bảng thô; ở Phần B nói về kỹ thuật xuất được danh sách nhưng không quyết thay owner hay hội đồng. Sau phiên: soát chéo biên bản và RACI, nhận phần chuẩn hoá số điện thoại về E.164 (R) trong điều kiện Phần A.
 - **Điều tôi học được** Custodian là R, không bao giờ là A. Phương án kỹ thuật như tạo segment trong công cụ SMS thay vì xuất bảng thô giúp giảm rủi ro mà không phải đổi người ký.
 
 ### @Hung-341
 
-- **Phần tôi đã đóng góp** Quan sát viên: ghi âm, ghi chép phiên họp, phiếu chấm nháp, mục chữa bài
+- **Phần tôi đã đóng góp** Quan sát viên. Trong phiên: ghi âm và ghi chép theo lượt nói, đếm lượt phát biểu từng vai, ghi bốn lần đổi hướng, chấm nháp 8/10. Sau phiên: viết mục chữa bài, đối chiếu biên bản và RACI với quy chế (Phần A về tầng owner, Trưởng khối Vận hành ký; người không liên quan để trống thay vì C), commit và push bài nhóm.
 - **Điều tôi học được** Ghi đúng lượt nói và câu nguyên văn giúp nhóm thấy chỗ phiên họp lệch với quy chế và sửa được khi viết biên bản. Chỗ nào ghi âm thiếu thì ghi rõ là thiếu, không đoán.
 
-PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản gửi qua PR. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
+PR của bài nhóm hiển thị công khai. Nhóm thống nhất ghi họ tên và MSSV ngay trong bản này.
