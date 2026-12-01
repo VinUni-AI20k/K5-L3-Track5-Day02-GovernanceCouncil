@@ -6,8 +6,9 @@
 - Kết quả: Từ chối
 - Quyết định: Không gửi tên, số điện thoại, ngày đón của khách đi sân bay cho đối tác bảo hiểm du lịch theo mô hình đối tác trả 15.000 đồng cho mỗi khách trong danh sách.
 - A (người ký, một chức danh): Chủ tịch hội đồng dữ liệu
+- R: Trưởng Data Engineering (cung cấp log xuất dữ liệu, điều kiện 4)
 - C: DPO, Trưởng khối Vận hành, Steward dữ liệu chuyến đi, Trưởng Marketing, Trưởng Pháp chế
-- I: Tổng giám đốc, Trưởng Data Engineering, Văn phòng governance
+- I: Tổng giám đốc, Văn phòng governance
 - Căn cứ pháp lý: Luật 91/2025/QH15 Điều 7 khoản 6 cấm "mua, bán dữ liệu cá nhân, trừ trường hợp luật có quy định khác". Tên và số điện thoại xác định được từng hành khách nên là dữ liệu cá nhân (Điều 2 khoản 1). Đối tác trả tiền cho mỗi khách có trong danh sách, tức là trả tiền để nhận dữ liệu cá nhân. Đó là bán dữ liệu cá nhân, và nhóm không tìm thấy luật nào cho phép trường hợp này. Điều 15 khoản 2 điểm b chỉ cho cung cấp dữ liệu cá nhân cho tổ chức khác khi chủ thể đồng ý, và theo Điều 9 khoản 2 điểm a, b, sự đồng ý chỉ có hiệu lực khi khách biết rõ mục đích và bên nhận dữ liệu. Trường "đồng ý nhận khuyến mãi" hiện có không nói tới việc chia sẻ cho đối tác bảo hiểm, nên không dùng làm căn cứ được. Kể cả khi xin thêm được sự đồng ý, mô hình trả tiền theo đầu khách vẫn bị Điều 7 khoản 6 cấm.
 - Ngày xem lại: 15/1/2027
 

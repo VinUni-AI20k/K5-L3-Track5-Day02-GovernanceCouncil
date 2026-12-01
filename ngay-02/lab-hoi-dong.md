@@ -36,7 +36,7 @@ TGĐ tổng giám đốc · CT HĐ chủ tịch hội đồng dữ liệu · TK 
 
 Lý do chọn A cho từng dòng:
 
-- **Hệ số cước theo tuyến:** dữ liệu và quy tắc giá thuộc một owner (khối Vận hành), không rời công ty, không cần ngân sách. Tầng owner. Tài chính là C vì doanh thu bị ảnh hưởng.
+- **Hệ số cước theo tuyến:** hồ sơ CaseCo Ngày 1 ghi bảng giá cước do nhóm Định giá soạn, trưởng khối Vận hành phê duyệt, nên chỉ có một owner. Dữ liệu không rời công ty, không cần ngân sách. Tầng owner. Tài chính là C: được hỏi trước vì doanh thu bị ảnh hưởng, nhưng không giữ bảng giá nên không phải owner thứ hai. Nếu Tài chính phản đối và hai bên không thống nhất được thì mới chạm hơn một owner và lên hội đồng.
 - **Đơn vị tiền / tổng hợp doanh thu:** định nghĩa doanh thu dùng chung cho Tài chính và Marketing, tức là chạm hơn một owner. Tầng hội đồng, chủ tịch hội đồng ký.
 - **SMS khuyến mãi:** dùng trong công ty, một owner. Tầng owner, khớp biên bản 0002.
 - **Chia sẻ cho đối tác ngoài:** dữ liệu rời công ty và có rủi ro pháp lý. Tầng hội đồng, khớp biên bản 0003.

@@ -6,8 +6,9 @@
 - Kết quả: Chấp thuận có điều kiện
 - Quyết định: Marketing được gửi SMS khuyến mãi cho khách đi tuyến lặp lại, chỉ gửi cho khách đã bật "đồng ý nhận khuyến mãi". Danh sách gửi là phân khúc tạo trong công cụ SMS, không xuất bảng thô. Gửi sớm nhất từ 15/12/2026, sau khi đủ điều kiện 1–5.
 - A (người ký, một chức danh): Trưởng khối Vận hành
-- C: DPO, Steward dữ liệu chuyến đi, Trưởng Marketing, Chủ tịch hội đồng dữ liệu
-- I: Trưởng Data Engineering, Văn phòng governance
+- R: Trưởng Marketing, Trưởng Data Engineering
+- C: DPO, Steward dữ liệu chuyến đi, Chủ tịch hội đồng dữ liệu
+- I: Văn phòng governance
 - Căn cứ pháp lý: Luật 91/2025/QH15 Điều 9 khoản 2: sự đồng ý chỉ có hiệu lực khi chủ thể biết rõ loại dữ liệu và mục đích xử lý. Dùng điểm đón, điểm trả, giờ đi để chọn người nhận khuyến mãi là mục đích mới, nên chỉ được dùng dữ liệu của khách đã đồng ý, và nội dung đồng ý phải nêu mục đích này. Điều 21 khoản 1: CaseCo là bên kiểm soát, phải lập hồ sơ đánh giá tác động và gửi cơ quan chuyên trách trong 60 ngày kể từ ngày đầu xử lý. Điều 31 khoản 3 điểm b: điểm đón, trả là dữ liệu vị trí, nền tảng ứng dụng phải thông báo cho người dùng về việc sử dụng. Lịch sử chuyến đi có thuộc dữ liệu nhạy cảm theo Nghị định 356/2025/NĐ-CP hay không: chưa xác định, DPO trả lời theo điều kiện 3.
 - Ngày xem lại: 15/1/2027
 
