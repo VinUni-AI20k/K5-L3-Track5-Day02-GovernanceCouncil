@@ -38,8 +38,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Jay-Gabriel
 
-- **Phần tôi đã đóng góp** Trưởng Marketing: trình bày đề xuất MKT-07
-- **Điều tôi học được** Trình bày nhầm chiều dữ liệu ở Phần B làm hội đồng hiểu sai rủi ro. Chiều dữ liệu và khoản tiền quyết định đề xuất nằm ở tầng nào, nên phải đọc kỹ hồ sơ trước khi trình.
+- **Phần tôi đã đóng góp** Trưởng khối Marketing (người đề xuất MKT-07) và phụ trách bảng RACI 5 quyết định. Trong phiên: trình bày đề xuất Phần A (SMS khuyến mãi tuyến lặp lại, mục tiêu tăng 10% quý I/2027) và Phần B (chia sẻ danh sách khách đi sân bay cho đối tác bảo hiểm, 15.000 đồng/khách); chấp nhận thu hẹp Phần A về nhóm 55% khách đã đồng ý, thực hiện nút từ chối một bước và báo cáo khiếu nại hằng tuần cho owner. Sau phiên: lập và soát bảng RACI (mỗi dòng đúng một A, DE không làm A, tách rõ C và I, không ghi khách hàng vào cột I).
+- **Điều tôi học được** Trình bày nhầm chiều dữ liệu ở Phần B làm hội đồng suýt hiểu sai rủi ro; chiều dữ liệu và khoản thu tiền quyết định trực tiếp đề xuất ở tầng nào và có vi phạm Điều 7 khoản 6 Luật 91/2025 hay không. Khi lập RACI, bên đề xuất và thực thi là R chứ không phải A cho dữ liệu của khối khác, và chỉ gán C cho người thực sự cần hỏi ý kiến trước.
 
 ### @laminh-h
 
