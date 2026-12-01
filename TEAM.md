@@ -7,15 +7,15 @@
 
 Điền một dòng cho mỗi thành viên. Dùng vai đã thống nhất trong [hồ sơ CaseCo](docs/handouts/01-ho-so-caseco.md#bảy-vai-trong-phiên-hội-đồng).
 
-| STT | Tên GitHub | Họ và tên | MSSV | Vai trong phiên họp | Phần việc phụ trách |
+| STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | @dihnhuonq130104 | Đinh Thị Hường | 2A202603569 | Chủ tịch hội đồng | Điều phối, TEAM.md, chạy tự kiểm, mở PR |
-| 2 | @NguyenQuangDunghe161764 | Nguyễn Quang Dũng | 2A202604031 | DPO | Biên bản Phần B (0003), tra Luật 91/2025 |
-| 3 | @nghongsan | Nguyễn Thị Hồng San | 2A202603513 | Trưởng khối Vận hành | Biên bản Phần A (0002), bài về nhà trước Ngày 3 |
-| 4 | @Jay-Gabriel | Trần Gia Bảo | 2A202603914 | Trưởng khối Marketing | RACI 5 quyết định |
-| 5 | @laminh-h | Hoàng Lam Minh | 2A202603566 | Steward dữ liệu chuyến đi | Tự chấm mức trưởng thành |
-| 6 | @AnK17-UIT | Nguyễn Hoàng Gia An | 2A202603799 | Trưởng Data Engineering | Soát chéo biên bản và RACI |
-| 7 | @Hung-341 | Lê Gia Hưng | 2A202603706 | Quan sát viên | Ghi chép phiên họp, phiếu chấm nháp, mục chữa bài, sửa biên bản và RACI theo quy chế, commit bài nhóm |
+| 1 | @dihnhuonq130104 | | | Chủ tịch hội đồng | Điều phối, TEAM.md, chạy tự kiểm, mở PR |
+| 2 | @NguyenQuangDunghe161764 | | | DPO | Biên bản Phần B (0003), tra Luật 91/2025 |
+| 3 | @nghongsan | | | Trưởng khối Vận hành | Biên bản Phần A (0002), bài về nhà trước Ngày 3 |
+| 4 | @Jay-Gabriel | | | Trưởng khối Marketing | RACI 5 quyết định |
+| 5 | @laminh-h | | | Steward dữ liệu chuyến đi | Tự chấm mức trưởng thành |
+| 6 | @AnK17-UIT | | | Trưởng Data Engineering | Soát chéo biên bản và RACI |
+| 7 | @Hung-341 | | | Quan sát viên | Ghi chép phiên họp, phiếu chấm nháp, mục chữa bài, sửa biên bản và RACI theo quy chế, commit bài nhóm |
 
 ## INDIVIDUAL
 
@@ -56,4 +56,4 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp** Quan sát viên. Trong phiên: ghi âm và ghi chép theo lượt nói, đếm lượt phát biểu từng vai, ghi bốn lần đổi hướng, chấm nháp 8/10. Sau phiên: viết mục chữa bài, đối chiếu biên bản và RACI với quy chế (Phần A về tầng owner, Trưởng khối Vận hành ký; người không liên quan để trống thay vì C), commit và push bài nhóm.
 - **Điều tôi học được** Ghi đúng lượt nói và câu nguyên văn giúp nhóm thấy chỗ phiên họp lệch với quy chế và sửa được khi viết biên bản. Chỗ nào ghi âm thiếu thì ghi rõ là thiếu, không đoán.
 
-PR của bài nhóm hiển thị công khai. Nhóm thống nhất ghi họ tên và MSSV ngay trong bản này.
+PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản gửi qua PR. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
