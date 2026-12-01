@@ -9,13 +9,13 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | @dihnhuonq130104 | | | Chủ tịch hội đồng | Điều phối, TEAM.md, chạy tự kiểm, mở PR |
-| 2 | @NguyenQuangDunghe161764 | | | DPO | Biên bản Phần B (0003), tra Luật 91/2025 |
-| 3 | @nghongsan | | | Trưởng khối Vận hành | Biên bản Phần A (0002) |
-| 4 | @Jay-Gabriel | | | Trưởng khối Marketing | RACI 5 quyết định |
-| 5 | @laminh-h | | | Steward dữ liệu chuyến đi | Tự chấm mức trưởng thành |
-| 6 | @AnK17-UIT | | | Trưởng Data Engineering | Soát chéo biên bản và RACI |
-| 7 | @Hung-341 | | | Quan sát viên | Ghi chép phiên họp, phiếu chấm nháp, mục chữa bài |
+| 1 | @dihnhuonq130104 | Đinh Thị Hường | 2A202603569 | Chủ tịch hội đồng | Điều phối, TEAM.md, chạy tự kiểm, mở PR |
+| 2 | @NguyenQuangDunghe161764 | Nguyễn Quang Dũng | 2A202604031 | DPO | Biên bản Phần B (0003), tra Luật 91/2025 |
+| 3 | @nghongsan | Nguyễn Thị Hồng San | 2A202603513 | Trưởng khối Vận hành | Biên bản Phần A (0002) |
+| 4 | @Jay-Gabriel | Trần Gia Bảo | 2A202603914 | Trưởng khối Marketing | RACI 5 quyết định |
+| 5 | @laminh-h | Hoàng Lam Minh | 2A202603566 | Steward dữ liệu chuyến đi | Tự chấm mức trưởng thành |
+| 6 | @AnK17-UIT | Nguyễn Hoàng Gia An | 2A202603799 | Trưởng Data Engineering | Soát chéo biên bản và RACI |
+| 7 | @Hung-341 | Lê Gia Hưng | 2A202603706 | Quan sát viên | Ghi chép phiên họp, phiếu chấm nháp, mục chữa bài |
 
 ## INDIVIDUAL
 
