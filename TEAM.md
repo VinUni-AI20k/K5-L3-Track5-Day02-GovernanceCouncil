@@ -23,8 +23,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @dihnhuonq130104
 
-- **Phần tôi đã đóng góp** Chủ tịch hội đồng. Trong phiên: đọc quy chế ở đầu phiên (chia sẻ ra ngoài do hội đồng quyết; dùng trong công ty do owner quyết, hội đồng cho ý kiến), mời từng vai phát biểu, hỏi còn ý kiến khác trước khi chốt, chốt Phần B từ chối kèm điều kiện mở lại. Sau phiên: điều phối nhóm, merge bài vào fork và mở PR #5 nộp bài.
-- **Điều tôi học được** Quy chế tôi đọc ở đầu phiên đã nói rõ ai ký, nhưng lúc chốt Phần A tôi lại tự nhận ký. Trước khi chốt, chủ tịch phải đối chiếu bốn tín hiệu leo thang, không dựa vào chức danh của mình.
+- **Phần tôi đã đóng góp** Trưởng nhóm, giữ vai Chủ tịch hội đồng. Trong phiên: mở phiên và đọc quy chế; điều khiển lượt nói theo nghị trình. Sau phiên: merge nhánh bài làm vào `main` của fork (PR #1), mở PR #5 `Ngày 2 · Nhóm 4` nộp vào repo đề bài, chạy tự kiểm và theo dõi các commit bổ sung của nhóm trước hạn.
+- **Điều tôi học được** Lúc chốt Phần A, tôi đặt nó ở "tầng marketing" và tự nhận ký, dù chính tôi vừa đọc quy chế nói việc dùng dữ liệu trong công ty do owner quyết. Nhóm phải sửa lại khi viết biên bản. Chủ tịch hội đồng không phải người ký mọi thứ: trước khi chốt, phải đối chiếu bốn tín hiệu leo thang cho từng phần, và chỉ ký khi quyết định thật sự thuộc tầng hội đồng, như Phần B.
 
 ### @NguyenQuangDunghe161764
 
