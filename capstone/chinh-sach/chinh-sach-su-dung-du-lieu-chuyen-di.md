@@ -1,6 +1,6 @@
 # Chính sách · Sử dụng dữ liệu chuyến đi của hành khách
 
-> **Bản nháp để nhóm soát.** CaseCo là công ty giả lập.
+> CaseCo là công ty giả lập.
 
 - **Tầng quy tắc:** chính sách (điều gì phải đúng, ai chịu trách nhiệm).
 - **Người duyệt:** hội đồng dữ liệu soạn, ban chỉ đạo (Tổng giám đốc) ban hành.

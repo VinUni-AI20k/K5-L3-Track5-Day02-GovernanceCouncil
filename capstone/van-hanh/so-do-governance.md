@@ -1,6 +1,6 @@
 # Sơ đồ governance của CaseCo · Nhóm Tập Đoàn Ba Chân
 
-> **Bản nháp để nhóm soát.** Dựa trên [hồ sơ CaseCo](../../docs/handouts/01-ho-so-caseco.md), [handout 04](../../docs/handouts/04-tang-quyet-dinh-va-leo-thang.md) và hai biên bản 0002, 0003. Mọi số liệu về CaseCo là giả lập.
+> Dựa trên [hồ sơ CaseCo](../../docs/handouts/01-ho-so-caseco.md), [handout 04](../../docs/handouts/04-tang-quyet-dinh-va-leo-thang.md) và hai biên bản 0002, 0003. Mọi số liệu về CaseCo là giả lập.
 
 ## Bốn tầng ra quyết định
 

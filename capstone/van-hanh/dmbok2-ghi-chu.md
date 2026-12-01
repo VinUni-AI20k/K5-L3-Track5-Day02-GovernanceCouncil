@@ -1,10 +1,10 @@
 # Ghi chú DMBOK2 · Data Governance · Nhóm Tập Đoàn Ba Chân
 
-> **Bản nháp, chưa đối chiếu với sách.** Nhóm cần mở chương Data Governance của DMBOK2, kiểm lại chương, trang và cách sách diễn đạt, rồi sửa hoặc xóa chỗ không khớp trước khi nộp.
+> Nguồn: DAMA-DMBOK2 (2017), chương 3 "Data Governance", phần tổ chức governance (các cơ quan điển hình và mô hình vận hành).
 
 ## Một điểm CaseCo đang làm khác sách
 
-**Quyết định theo tầng, mỗi tầng một người ký (không do hội đồng biểu quyết).** DMBOK2 mô tả governance chủ yếu qua các cơ quan và vai trò như hội đồng, chủ tịch, steward và owner. CaseCo cũng có cấu trúc đó, nhưng thêm hai ràng buộc: mỗi biên bản đúng một chức danh ký (A), và quyết định chỉ lên tầng trên khi có một trong bốn tín hiệu leo thang. Hội đồng chỉ cho ý kiến (C).
+**Quyết định theo tầng, mỗi tầng một người ký (không do hội đồng biểu quyết).** DMBOK2 mô tả governance qua các cơ quan: ban chỉ đạo (Data Governance Steering Committee), hội đồng (Data Governance Council), văn phòng governance (Data Governance Office) và các nhóm steward; sách để từng tổ chức tự định quyền quyết của mỗi cơ quan. CaseCo cũng có cấu trúc đó, nhưng thêm hai ràng buộc: mỗi biên bản đúng một chức danh ký (A), và quyết định chỉ lên tầng trên khi có một trong bốn tín hiệu leo thang. Hội đồng chỉ cho ý kiến (C).
 
 ## Vì sao CaseCo làm khác
 

@@ -1,6 +1,6 @@
 # Tiêu chuẩn · Số điện thoại hành khách
 
-> **Bản nháp để nhóm soát.** CaseCo là công ty giả lập.
+> CaseCo là công ty giả lập.
 
 - **Tầng quy tắc:** tiêu chuẩn (cụ thể, đo được).
 - **Người duyệt:** hội đồng dữ liệu (chủ tịch ký).

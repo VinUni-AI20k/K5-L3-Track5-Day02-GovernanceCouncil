@@ -41,4 +41,4 @@ Trưởng Marketing đề xuất gửi tên, số điện thoại, ngày đón c
 
 Hội đồng đổi hướng khi thấy hai vấn đề chồng lên nhau: trả tiền theo đầu khách là mua bán dữ liệu cá nhân, còn bỏ tiền đi thì vẫn thiếu sự đồng ý chia sẻ cho bên thứ ba. Điều kiện không sửa được mô hình này nên kết quả là từ chối. Hai cách làm lại ghi ở điều kiện 1.
 
-**Bằng chứng:** Hồ sơ MKT-07 (docs/handouts/01-ho-so-caseco.md); ghi chép phiên họp trong ngay-02/lab-hoi-dong.md; Điều 9, 15 trong docs/handouts/08-trich-luat-91-2025.md; Điều 7 đối chiếu toàn văn Luật 91/2025/QH15 trên Công báo số 971 + 972 ngày 24/7/2025.
+**Bằng chứng:** Hồ sơ MKT-07 (docs/handouts/01-ho-so-caseco.md); ghi chép phiên họp trong ngay-02/lab-hoi-dong.md; Điều 9, 15 trong docs/handouts/08-trich-luat-91-2025.md; Điều 7 khoản 6 đối chiếu hai bản toàn văn Luật 91/2025/QH15 (hethongphapluat.com, lsvn.vn), cùng câu chữ; chưa đối chiếu bản in Công báo.
